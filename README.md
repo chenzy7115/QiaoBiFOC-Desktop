@@ -2,6 +2,10 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+> **Teaching edition.** The production desktop app is
+> [qiaobi-foc-desktop](https://github.com/chenzy7115/qiaobi-foc-desktop), paired with the production
+> firmware [qiaobi-foc](https://github.com/chenzy7115/qiaobi-foc) (ESP-IDF v6.0.2, protocol v1.2).
+
 Windows host application for the QiaoBi FOC dual-motor ESP32 driver: safety
 handshake, live dual-motor plots, TORQUE/VEL/POS/VELPOS targets, PID and
 protection parameters, CSV logging, and fault diagnostics.

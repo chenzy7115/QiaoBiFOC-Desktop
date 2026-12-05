@@ -2,6 +2,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+> **教学版。** 生产版上位机见 [qiaobi-foc-desktop](https://github.com/chenzy7115/qiaobi-foc-desktop)，
+> 配套生产版固件见 [qiaobi-foc](https://github.com/chenzy7115/qiaobi-foc)（ESP-IDF v6.0.2，协议 v1.2）。
+
 QiaoBi FOC 双电机驱动器（ESP32 FOC）的 Windows 调试上位机：安全握手、双路实时曲线、
 TORQUE/VEL/POS/VELPOS 目标、PID 与保护参数、CSV 记录、故障诊断。
 
